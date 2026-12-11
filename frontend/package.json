@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node initiate && node initiate && next dev",
-    "build": "node initiate && node initiate && next build --webpack",
+    "dev": "node initiate && node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && node initiate && next build --webpack",
     "opennext:build": "npx opennextjs-cloudflare build",
     "preview": "npm run opennext:build && opennextjs-cloudflare preview",
     "deploy": "npm run opennext:build && opennextjs-cloudflare deploy",
-    "start": "node initiate && node initiate && next start",
+    "start": "node initiate && node initiate && node initiate && next start",
     "lint": "eslint",
     "seo:check": "node scripts/seo-check.mjs"
   },
